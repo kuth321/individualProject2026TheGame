@@ -6,8 +6,10 @@ public class Character{
   protected String name;
   public Character(String name,int health){
     this.name = name;
-    if (health > MAX_HEALTH){
+    if (health <= MAX_HEALTH){
       this.health = health;
+    } else{
+      this.health = MAX_HEALTH;
     }
   }
   public String getName(){

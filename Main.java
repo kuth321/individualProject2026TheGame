@@ -27,8 +27,12 @@ public class Main{
           for(int i = 0;i<8;i++){
             System.out.println(i + ". " + p.getItem(i).getName());
           }
+          System.out.println(p.toString());
+          System.out.println("$"+p.getMoney());
+          break;
 
         case "shop":
+          System.out.println("$"+p.getMoney());
           for (int i = 0;i<Material.MATERIALS.length;i++){
             System.out.println(i + ". " + Material.MATERIALS[i].toString());
           }
